@@ -18,7 +18,7 @@ Many useful packages have been developed by the community in order to make serve
 
 ## Integration with CI/CD Tools
 
-We decided to use CircleCI free tier tooling to manage our continuous integration and deployment logic.
+We decided to use [CircleCI](https://circleci.com/) free tier tooling to manage our continuous integration and deployment logic.
 
 ### CI
 

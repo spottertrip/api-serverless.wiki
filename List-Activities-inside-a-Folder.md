@@ -1,6 +1,4 @@
-### List Folders
-
-List all folders inside a travel band
+### List Activities inside a folder
 
 ### URL
 http://{{host}}/travel-bands/{travelBandId}/folders/{folderId}/activities
